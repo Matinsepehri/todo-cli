@@ -7,14 +7,14 @@ def save(tasks):
     for task in tasks:
         data.append(task.to_dict())
 
-    with open("~/workspace/py_project/todo_cli/data/tasks.json", "w") as file:
+    with open(r"/home/lynx/workspace/py_project/todo_cli/data/tasks.json", "w") as file:
         json.dump(data, file, indent=4)
 
 
 def load():
 
     try:
-        with open("~/workspace/py_project/todo_cli/data/tasks.json", "r") as file:
+        with open(r"/home/lynx/workspace/py_project/todo_cli/data/tasks.json", "r") as file:
             data = json.load(file)
 
     except FileNotFoundError:
