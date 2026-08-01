@@ -3,42 +3,46 @@ from Task_manager import Task_manager
 ok = True
 
 
-print("hello this is best todo list aplication")
+print("Welcome to Todo CLI")
 print("\n")
 tasks = Task_manager()
 while ok:    
-    print("select your work: ")
-    print("1. Add")
-    print("2. Complete")
-    print("3. Remove")
-    print("4. List")
+    print("Select an option from the menu below: ")
+    print("1. Add a new task")
+    print("2. Mark a task as completed")
+    print("3. Remove a task")
+    print("4. View all tasks")
     print("5. Exit")
     user_work = int(input("send your choice number: "))
     
     if user_work == 1:
-        title = input("input your title: ")
+        title = input("Enter the task title: ")
         tasks.add_task(title)
+        print("Task added successfully.")
         print("youre todo list : ")
         tasks.show_list()
 
     elif user_work == 2:
-        print("what title you do: ")
+        print("Your task:  ")
         tasks.show_list()
-        num = int(input("inpute your title number: "))
+        num = int(input("Enter the task number to mark as completed: "))
         tasks.complet_task(num)
+        print("Task marked as completed.")
         tasks.show_list()
 
     elif user_work == 3:
         tasks.show_list()
-        num = int(input("inpute number you want remove: "))
+        num = int(input("Enter the task number to remove: "))
         tasks.remove_task(num)
-        print("your task removing complete")
+        print("Task removed successfully.")
 
     elif user_work == 4:
+        print("your task: ")
         tasks.show_list()
 
     elif user_work == 5:
-        print("thanks for using this app ")
+        print("Thank you for using Todo CLI! ")
+        print("Good bye")
         ok = False
 
     else:
