@@ -9,9 +9,9 @@ tasks = Task_manager()
 while ok:    
     print("select your work: ")
     print("1. Add")
-    print("2. List")
-    print("3. Complete")
-    print("4. Remove")
+    print("2. Complete")
+    print("3. Remove")
+    print("4. List")
     print("5. Exit")
     user_work = int(input("send your choice number: "))
     
